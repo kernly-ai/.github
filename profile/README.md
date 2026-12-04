@@ -8,7 +8,7 @@ Kernly is an engineering and AI consulting firm. We build the core of how teams 
 - **AI in production**: moving AI pilots into real use, with cost, latency and monitoring planned in.
 - **Modernization**: bringing older systems up to date without stopping the business.
 
-Website: [kernly.ai](https://kernly.ai) · Email: ahmed@kernly.ai
+Website: [kernly.ai](https://kernly.ai) · Email: build@kernly.ai
 
 ---
 
